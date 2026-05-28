@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Сайт</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial;
+    scroll-behavior:smooth;
+}
+
+/* МЕНЮ */
+nav{
+    display:flex;
+    justify-content:center;
+    background:#222;
+    position:fixed;
+    top:0;
+    width:100%;
+}
+
+nav a{
+    padding:15px 20px;
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:white;
+    color:black;
+}
+
+/* СЕКЦИИ */
+section{
+    padding:80px 20px 40px;
+    min-height:100vh;
+}
+
+/* ГАЛЕРЕЯ */
+.gallery{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.gallery img{
+    width:180px;
+}
+
+/* ФОРМА */
+input{
+    display:block;
+    margin:5px 0 15px;
+}
+
+button{
+    margin-right:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- МЕНЮ -->
+<nav>
+<a href="#home">Главная</a>
+<a href="#gallery">Галерея</a>
+<a href="#contacts">Контакты</a>
+</nav>
+
+---
+
+<!-- ГЛАВНАЯ -->
+<section id="home">
+
+<h1>МОЙ САЙТ</h1>
+
+<p>
+Это учебный сайт, созданный ток на HTML и CSS.  
+Он показывает страницы и навигацию по ним.
+</p>
+
+<p>
+Здесь я развлекаюсь.......
+</p>
+
+<h2>Навыки</h2>
+
+<ul>
+<li>HTML структура</li>
+<li>CSS стили</li>
+<li>Верстка страниц</li>
+<li>Покос травы триммером</li>
+<li>Сварка металлических конструкций</li>
+<li>Всяческий ремонт по дому и тд.</li>
+</ul>
+
+<h2>Russian Fishing 4</h2>
+
+<p>Ниже 5 картинок</p>
+
+<div class="gallery">
+<img src="6.png">
+<img src="7.png">
+<img src="8.png">
+<img src="9.png">
+<img src="10.png">
+</div>
+
+</section>
+
+---
+
+<!-- ГАЛЕРЕЯ -->
+<section id="gallery">
+
+<h1>Галерея в играх</h1>
+
+<div class="gallery">
+<img src="1.png">
+<img src="2.png">
+<img src="3.png">
+<img src="4.png">
+<img src="5.png">
+</div>
+
+</section>
+
+---
+
+<!-- КОНТАКТЫ -->
+<section id="contacts">
+
+<h1>КОНТАКТЫ</h1>
+
+<ul>
+<li>Email: ruslanLOX@mail.com</li>
+<li>Телефон: +8 800 555 35 35 лучше позвонить чем у кого то занимать</li>
+</ul>
+
+<h2>Форма</h2>
+
+<form>
+
+<p>Имя</p>
+<input type="text">
+
+<p>Email</p>
+<input type="email">
+
+<p>Телефон</p>
+<input type="tel">
+
+<p>Способ связи</p>
+
+<label><input type="checkbox"> Телефон</label>
+
+<label><input type="checkbox"> Email</label>
+
+<button>Отправить</button>
+<button type="reset">Очистить</button>
+
+</form>
+
+</section>
+
+</body>
+</html>
